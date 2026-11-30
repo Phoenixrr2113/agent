@@ -30,7 +30,7 @@
     "code-chopper": "^0.1.6",
     "diff": "^8.0.2",
     "dotenv": "^17.2.3",
-    "glob": "^13.0.0",
+    "glob": "^14.0.6",
     "gpt-tokenizer": "^3.4.0",
     "jsdom": "^27.2.0",
     "minimatch": "^10.1.1",
